@@ -229,6 +229,16 @@
     flex-wrap: wrap;
     gap: 0.8rem;
 }
+.project-links {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 0.2rem;
+}
+
+.project-links:has(a:nth-child(2)) {
+    align-self: flex-end;
+}
 
 .project-tag {
     display: inline-flex;
@@ -372,3 +382,4 @@
 @media (hover: none) {
     .project-box:hover, .project-tag:hover, .external-link:hover { transform: none; }
 }
+

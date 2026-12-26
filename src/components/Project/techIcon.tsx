@@ -1,4 +1,3 @@
-
 import {
   SiPhp,
   SiLaravel,
@@ -15,13 +14,21 @@ import {
   SiGooglecloud,
   SiApacheairflow,
   SiCss,
-  SiElectron, 
-  SiVite 
+  SiElectron,
+  SiVite,
+  SiTypescript,
+  SiThreedotjs,
+  SiBlender,
 } from "react-icons/si";
 
 import { MdEmail } from "react-icons/md";
 
-import { FaCode, FaDatabase, FaRandom,  FaExternalLinkAlt } from "react-icons/fa";
+import {
+  FaCode,
+  FaDatabase,
+  FaRandom,
+  FaExternalLinkAlt,
+} from "react-icons/fa";
 import type { IconType } from "react-icons";
 
 export const techIcons: Record<string, IconType> = {
@@ -52,6 +59,12 @@ export const techIcons: Record<string, IconType> = {
   "SmartSpectra SDK": FaCode,
   Ollama: FaCode,
   ElevenLabs: FaCode,
+  TypeScript: SiTypescript,
+  "Three.js": SiThreedotjs,
+  "React Three Fiber": SiReact,
+  Drei: SiThreedotjs,
+  Blender: SiBlender,
+  Kiro: FaCode,
 };
 
 export const defaultTechIcon = FaCode;
