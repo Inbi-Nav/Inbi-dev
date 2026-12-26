@@ -12,7 +12,7 @@ import { useScrollAnimation } from "./hooks/useScrollAnimation";
 
 function App() {
 
-    const [isDarkMode, setIsDarkMode] = useState(false);
+    const [isDarkMode, setIsDarkMode] = useState(true);
     const [language, setLanguage] = useState<Language>("es");
     useScrollAnimation(true);
     const toggleDarkMode = () => {
